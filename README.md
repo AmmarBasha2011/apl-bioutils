@@ -24,7 +24,7 @@ pip install bioutils
 
 ## الكلمات اللي بتضيفها
 
-**67 عنصراً عربياً** (الدوال: 63، الثوابت: 4).
+**59 عنصراً عربياً** (الدوال: 55، الثوابت: 4).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -39,14 +39,6 @@ pip install bioutils
 | `بياوتيلس_اكسيسيونس_كويرك_ناميسباك` | `bioutils.accessions.coerce_namespace` | دالة |
 | `بياوتيلس_اكسيسيونس_ينفير_ناميسباسيس` | `bioutils.accessions.infer_namespaces` | دالة |
 | `بياوتيلس_اكسيسيونس_ينفير_ناميسباك` | `bioutils.accessions.infer_namespace` | دالة |
-| `بياوتيلس_بار_بار_ميتا` | `bioutils.par.ParMeta` | دالة |
-| `بياوتيلس_بار_جلب_بار_ريجيونس` | `bioutils.par.get_par_regions` | دالة |
-| `بياوتيلس_بار_جلب_بار_طبّق` | `bioutils.par.get_par_map` | دالة |
-| `بياوتيلس_بار_جلب_بار_لابيل` | `bioutils.par.get_par_label` | دالة |
-| `بياوتيلس_بار_جلب_بار_مابس` | `bioutils.par.get_par_maps` | دالة |
-| `بياوتيلس_بار_جلب_بار_ميتا` | `bioutils.par.get_par_meta` | دالة |
-| `بياوتيلس_بار_جلب_بار_ناميس` | `bioutils.par.get_par_names` | دالة |
-| `بياوتيلس_بار_ين_بار` | `bioutils.par.in_par` | دالة |
 | `بياوتيلس_ديجيست_ديجيست` | `bioutils.digest.Digest` | دالة |
 | `بياوتيلس_ديجيست_ديجيست_اس_أساس_64` | `bioutils.digest.Digest.as_base64` | دالة |
 | `بياوتيلس_ديجيست_ديجيست_اس_أساس_64_ورل` | `bioutils.digest.Digest.as_base64url` | دالة |
