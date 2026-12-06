@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة bioutils لـ APL.
 
-مكتبة bioutils للغة APL.
+مكتبة bioutils — مكتبة bioutils للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية bioutils، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -20,14 +20,6 @@ BIOUTILS_FUNCS = {
     "بياوتيلس_اكسيسيونس_كويرك_ناميسباك": "bioutils.accessions.coerce_namespace",
     "بياوتيلس_اكسيسيونس_ينفير_ناميسباسيس": "bioutils.accessions.infer_namespaces",
     "بياوتيلس_اكسيسيونس_ينفير_ناميسباك": "bioutils.accessions.infer_namespace",
-    "بياوتيلس_بار_بار_ميتا": "bioutils.par.ParMeta",
-    "بياوتيلس_بار_جلب_بار_ريجيونس": "bioutils.par.get_par_regions",
-    "بياوتيلس_بار_جلب_بار_طبّق": "bioutils.par.get_par_map",
-    "بياوتيلس_بار_جلب_بار_لابيل": "bioutils.par.get_par_label",
-    "بياوتيلس_بار_جلب_بار_مابس": "bioutils.par.get_par_maps",
-    "بياوتيلس_بار_جلب_بار_ميتا": "bioutils.par.get_par_meta",
-    "بياوتيلس_بار_جلب_بار_ناميس": "bioutils.par.get_par_names",
-    "بياوتيلس_بار_ين_بار": "bioutils.par.in_par",
     "بياوتيلس_ديجيست_ديجيست": "bioutils.digest.Digest",
     "بياوتيلس_ديجيست_ديجيست_اس_أساس_64": "bioutils.digest.Digest.as_base64",
     "بياوتيلس_ديجيست_ديجيست_اس_أساس_64_ورل": "bioutils.digest.Digest.as_base64url",
@@ -81,12 +73,12 @@ BIOUTILS_CONSTS = {
     "بياوتيلس_كورديناتيس_PLUS_ستراند": "bioutils.coordinates.PLUS_STRAND",
 }
 
-IMPORT_MODULES = ['bioutils', 'bioutils.accessions', 'bioutils.assemblies', 'bioutils.coordinates', 'bioutils.cytobands', 'bioutils.digest', 'bioutils.digests', 'bioutils.exceptions', 'bioutils.normalize', 'bioutils.par', 'bioutils.seqfetcher', 'bioutils.sequences', 'bioutils.vmc_digest']
+IMPORT_MODULES = ['bioutils', 'bioutils.accessions', 'bioutils.assemblies', 'bioutils.coordinates', 'bioutils.cytobands', 'bioutils.digest', 'bioutils.digests', 'bioutils.exceptions', 'bioutils.normalize', 'bioutils.seqfetcher', 'bioutils.sequences', 'bioutils.vmc_digest']
 IMPORT_CHECK = r"(?<![\w.])(?:bioutils)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 BIOUTILS_HELP = [
-    "# bioutils - مكتبة bioutils للغة APL",
+    "# bioutils - مكتبة bioutils — مكتبة bioutils للغة APL للغة APL",
 ]
 
 _BIOUTILS_TOKEN = re.compile(
